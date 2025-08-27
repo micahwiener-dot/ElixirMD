@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natterjack Finance Landing</title>
+  <style>
+    body {margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.5;color:#111;background:#fff;}
+    header {position:sticky;top:0;background:#fff;backdrop-filter:blur(8px);border-bottom:1px solid #eee;}
+    header .container {max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:1rem;}
+    nav a {margin:0 0.75rem;text-decoration:none;color:#333;font-weight:500;}
+    nav a:hover {color:#4f46e5;}
+    .btn {display:inline-block;padding:0.75rem 1.25rem;border-radius:0.75rem;font-weight:600;text-decoration:none;}
+    .btn-primary {background:#4f46e5;color:#fff;}
+    .btn-primary:hover {background:#4338ca;}
+    .btn-outline {border:1px solid #ccc;color:#333;}
+    .btn-outline:hover {border-color:#999;}
+    section {padding:4rem 1rem;}
+    .container {max-width:1200px;margin:0 auto;}
+    .hero {display:grid;gap:2rem;align-items:center;}
+    .hero h1 {font-size:2.5rem;font-weight:800;}
+    .stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:2rem;}
+    .stat {background:#f9f9ff;border:1px solid #eee;padding:1rem;border-radius:1rem;text-align:center;}
+    .features {display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:2rem;}
+    .feature {background:#fff;border:1px solid #eee;padding:1.5rem;border-radius:1rem;}
+    .faq {border:1px solid #ddd;border-radius:0.75rem;overflow:hidden;}
+    .faq-item {border-bottom:1px solid #ddd;}
+    .faq-item button {width:100%;text-align:left;padding:1rem;font-weight:600;background:#fff;border:none;cursor:pointer;}
+    .faq-item div {padding:0 1rem 1rem;color:#555;}
+    form {display:grid;gap:1rem;}
+    form input, form textarea {width:100%;padding:0.5rem;border:1px solid #ccc;border-radius:0.5rem;}
+    footer {padding:2rem 1rem;border-top:1px solid #eee;text-align:center;font-size:0.9rem;color:#666;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div><strong>Natterjack Finance</strong></div>
+      <nav>
+        <a href="#how">How it Works</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Get Started</a>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <div>
+      <h1>Finance care today, <span style="color:#4f46e5">grow revenue</span> tomorrow.</h1>
+      <p style="color:#555;max-width:600px;">Replace this copy with your program specifics—APR ranges, terms, credit bands, and partner value props.</p>
+      <div style="margin-top:1rem;">
+        <a href="#contact" class="btn btn-primary">Request a Demo</a>
+        <a href="#how" class="btn btn-outline">How it Works</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div><strong>&lt;48 hrs</strong></div><div>Typical approval time</div></div>
+        <div class="stat"><div><strong>$25k</strong></div><div>Max ticket size</div></div>
+        <div class="stat"><div><strong>6–60 mo</strong></div><div>Term options</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="benefits" class="container">
+    <h2>Why practices choose us</h2>
+    <p style="color:#555;">Drop-in financing that increases case acceptance and smooths cash flow—without admin headaches.</p>
+    <div class="features">
+      <div class="feature"><h3>Higher Acceptance</h3><p>Approve a wider credit spectrum with smart, tiered offers that fit patient budgets.</p></div>
+      <div class="feature"><h3>Fast Funding</h3><p>Same- or next-day funding on completed cases so you can run a tighter operation.</p></div>
+      <div class="feature"><h3>Compliant & Secure</h3><p>Bank-grade security and fully compliant workflows built for healthcare finance.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="container" style="background:#f9f9ff;">
+    <h2>Simple, staff-friendly process</h2>
+    <div class="features">
+      <div class="feature"><h3>1. Pre-qual in 60s</h3><p>Patients scan a QR or receive a link. Soft pull only.</p></div>
+      <div class="feature"><h3>2. Offer selection</h3><p>Clear terms, monthly payment view, optional co-applicant.</p></div>
+      <div class="feature"><h3>3. Complete & fund</h3><p>Close digitally; funds released promptly on case completion.</p></div>
+    </div>
+  </section>
+
+  <section id="faq" class="container">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <button>Does pre-qualification affect credit?</button>
+        <div>No, initial checks are soft pulls. A hard inquiry occurs only upon accepting an offer.</div>
+      </div>
+      <div class="faq-item">
+        <button>What are the APR and terms?</button>
+        <div>Typical ranges are for illustration only; configure to match your lenders and risk bands.</div>
+      </div>
+      <div class="faq-item">
+        <button>How fast do we receive funds?</button>
+        <div>Completed cases fund same- or next-business day to the practice account.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container" style="background:#f9f9ff;">
+    <h2>Let’s launch your financing program</h2>
+    <form>
+      <input type="text" placeholder="First name" />
+      <input type="text" placeholder="Last name" />
+      <input type="email" placeholder="Work email" />
+      <input type="text" placeholder="Practice name" />
+      <textarea placeholder="Message"></textarea>
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Natterjack Finance. All rights reserved.</p>
+    <a href="#">Privacy</a> | <a href="#">Terms</a>
+  </footer>
+</body>
+</html>
